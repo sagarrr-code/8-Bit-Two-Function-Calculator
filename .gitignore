@@ -1,0 +1,17 @@
+
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Temporary and backup files
+*.bak
+*.qws
+*.rpt
+*.log
+*.wlf
+
+# Questa simulation files
+work/
+transcript
